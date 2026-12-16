@@ -1,1 +1,2 @@
-"node_modules`ndist" | Out-File -Encoding ascii .gitignore
+node_modules
+dist
