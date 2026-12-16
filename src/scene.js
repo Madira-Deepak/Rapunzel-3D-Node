@@ -131,6 +131,7 @@ export async function start(el, { onStatus, onReady, onCount }) {
   onStatus(ml ? 'AI depth ✓ — drag to rotate, scroll to zoom' : 'approximate depth — drag to rotate');
 
   const loop = (now) => {
+    farCam.z = Math.max(14, H * 1.55, 13.3 / cam.aspect);
     raf = requestAnimationFrame(loop);
     const t = (now - t0) / 1000;
     uniforms.uTime.value = t;
